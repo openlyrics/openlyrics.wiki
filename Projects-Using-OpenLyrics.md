@@ -6,15 +6,15 @@ Please post corrections or additions in the comment section.
 |---------|-----------|--------|--------|----------|--------------------|
 | [Chordially](https://play.google.com/store/apps/details?id=uk.co.ottervalesoftware.chordially) | Android | Yes | Yes | 0.8 | Chords | 
 | [Church Music Organiser](http://www.churchmusicorganiser.com/) | Windows | Yes | Yes | 0.8 | | 
-| [ExpoSong](http://code.google.com/p/exposong) | Linux, Windows | Yes | Yes | 0.7 | | 
-| [FreeWorship](http://freeworship.org.uk/) | Windows | Yes | Yes | 0.7, 0.8 | | 
+| [ExpoSong](https://github.com/exposong/exposong) | Linux, Windows | Yes | Yes | 0.7 | | 
+| [FreeWorship](https://freeworship.co.uk/) | Windows | Yes | Yes | 0.7, 0.8 | | 
 | [MySongBook](http://www.webosnation.com/mysongbook) | WebOS | Yes | Yes | 0.8 | Chords | 
 | [mySongs](https://github.com/michote/mySongs) | Browser | Yes | Yes | 0.8 | Chords | 
-| [OpenLP](http://openlp.org/) | Linux, Mac, Windows | Yes | Yes | 0.7, 0.8 | | 
+| [OpenLP](https://openlp.org/) | Linux, Mac, Windows | Yes | Yes | 0.7, 0.8 | | 
 | [Praisenter](http://praisenter.org/) | Linux, Mac, Windows | Yes | No | 0.8 | | 
-| [Quelea](http://quelea.org/) | Linux, Windows | Yes | Yes | 0.8 | | 
-| [VideoPsalm](http://myvideopsalm.weebly.com/) | Windows | Yes | No | 0.8 | Chords | 
-| [WordsLive](http://wordslive.org/) | Windows | Yes | Yes | 0.8 | Chords | 
+| [Quelea](https://quelea.org/) | Linux, Windows | Yes | Yes | 0.8 | | 
+| [VideoPsalm](https://myvideopsalm.weebly.com/) | Windows | Yes | No | 0.8 | Chords | 
+| [WordsLive](https://wordslive.org/) | Windows | Yes | Yes | 0.8 | Chords | 
 | [ZionWorx](http://zionworx.net/) | Windows | Yes | No | 0.8 | |
 
 \* Possible Features are: Multiple Languages, Chords, Parts, Transliteration
