@@ -25,6 +25,6 @@ Please post corrections or additions in the comment section.
 * [kfprimm/openlyrics](https://github.com/kfprimm/openlyrics) (C Library)
 * [isbm/jopenlyricslib](https://github.com/isbm/jopenlyricslib) (Java Library)
 * [FiniteLooper/OpenLyrics-parser](https://github.com/FiniteLooper/OpenLyrics-parser) (NPM package - TypeScript/JavaScript)
-* Javascript
-  * [Import](https://github.com/michote/mySongs/blob/master/source/helper/ParseXml.js)
-  * [Export](https://github.com/michote/mySongs/blob/master/source/helper/WriteXml.js)
+* [michote/mySongs](https://github.com/michote/mySongs) (JavaScript)
+  * [Importer](https://github.com/michote/mySongs/blob/master/source/helper/ParseXml.js)
+  * [Exporter](https://github.com/michote/mySongs/blob/master/source/helper/WriteXml.js)
