@@ -9,7 +9,7 @@ Please post corrections or additions in the comment section.
 | [ExpoSong](https://github.com/exposong/exposong)                                               | Linux, Windows      | Yes | Yes | 0.7      |        | 
 | [FreeWorship](https://freeworship.co.uk/)                                                      | Windows             | Yes | Yes | 0.7, 0.8 |        | 
 | [mySongs](https://github.com/michote/mySongs)                                                  | Browser             | Yes | Yes | 0.8      | Chords | 
-| [LyricConverter](https://github.com/FiniteLooper/LyricConverter)                               | Browser             | Yes | Yes | 0.8, 0.9 |        | 
+| [LyricConverter](https://github.com/ChrisMBarr/LyricConverter)                                 | Browser             | Yes | Yes | 0.8, 0.9 |        | 
 | [OpenLP](https://openlp.org/)                                                                  | Linux, Mac, Windows | Yes | Yes | 0.7, 0.8 |        | 
 | [Praisenter](http://praisenter.org/)                                                           | Linux, Mac, Windows | Yes | No  | 0.8      |        | 
 | [Quelea](https://quelea.org/)                                                                  | Linux, Windows      | Yes | Yes | 0.8      |        | 
@@ -24,7 +24,7 @@ Please post corrections or additions in the comment section.
 
 * [kfprimm/openlyrics](https://github.com/kfprimm/openlyrics) (C Library)
 * [isbm/jopenlyricslib](https://github.com/isbm/jopenlyricslib) (Java Library)
-* [FiniteLooper/OpenLyrics-parser](https://github.com/FiniteLooper/OpenLyrics-parser) (NPM package - TypeScript/JavaScript)
+* [ChrisMBarr/OpenLyrics-parser](https://github.com/ChrisMBarr/OpenLyrics-parser) (NPM package - TypeScript/JavaScript)
 * [michote/mySongs](https://github.com/michote/mySongs) (JavaScript)
   * [Importer](https://github.com/michote/mySongs/blob/master/source/helper/ParseXml.js)
   * [Exporter](https://github.com/michote/mySongs/blob/master/source/helper/WriteXml.js)
