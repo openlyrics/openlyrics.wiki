@@ -28,3 +28,4 @@ Please post corrections or additions in the comment section.
 * [michote/mySongs](https://github.com/michote/mySongs) (JavaScript)
   * [Importer](https://github.com/michote/mySongs/blob/master/source/helper/ParseXml.js)
   * [Exporter](https://github.com/michote/mySongs/blob/master/source/helper/WriteXml.js)
+* [openlyrics](https://crates.io/crates/openlyrics) (Rust library)
