@@ -10,6 +10,7 @@ Please post corrections or additions in the comment section.
 | [FreeWorship](https://freeworship.co.uk/)                                                      | Windows             | Yes | Yes | 0.7, 0.8 |        | 
 | [mySongs](https://github.com/michote/mySongs)                                                  | Browser             | Yes | Yes | 0.8      | Chords | 
 | [LyricConverter](https://github.com/ChrisMBarr/LyricConverter)                                 | Browser             | Yes | Yes | 0.8, 0.9 |        | 
+| [Lyricweb](https://lyricweb.org/) ([GitHub](https://github.com/qwandor/lyricweb)) | Browser | Yes | No | 0.8 | |
 | [OpenLP](https://openlp.org/)                                                                  | Linux, Mac, Windows | Yes | Yes | 0.7, 0.8 |        | 
 | [Praisenter](http://praisenter.org/)                                                           | Linux, Mac, Windows | Yes | No  | 0.8      |        | 
 | [Quelea](https://quelea.org/)                                                                  | Linux, Windows      | Yes | Yes | 0.8      |        | 
